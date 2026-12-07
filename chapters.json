@@ -1,0 +1,177 @@
+[
+  {
+    "title": "1. Welcome to Software Construction",
+    "file": "chapters/ch-01.md",
+    "part": "I · Foundations"
+  },
+  {
+    "title": "2. Metaphors for a Richer Understanding of Software Development",
+    "file": "chapters/ch-02.md",
+    "part": "I · Foundations"
+  },
+  {
+    "title": "3. Measure Twice, Cut Once: Upstream Prerequisites",
+    "file": "chapters/ch-03.md",
+    "part": "I · Foundations"
+  },
+  {
+    "title": "4. Key Construction Decisions",
+    "file": "chapters/ch-04.md",
+    "part": "I · Foundations"
+  },
+  {
+    "title": "5. Design in Construction",
+    "file": "chapters/ch-05.md",
+    "part": "II · High-quality code"
+  },
+  {
+    "title": "6. Working Classes",
+    "file": "chapters/ch-06.md",
+    "part": "II · High-quality code"
+  },
+  {
+    "title": "7. High-Quality Routines",
+    "file": "chapters/ch-07.md",
+    "part": "II · High-quality code"
+  },
+  {
+    "title": "8. Defensive Programming",
+    "file": "chapters/ch-08.md",
+    "part": "II · High-quality code"
+  },
+  {
+    "title": "9. The Pseudocode Programming Process",
+    "file": "chapters/ch-09.md",
+    "part": "II · High-quality code"
+  },
+  {
+    "title": "10. General Issues in Using Variables",
+    "file": "chapters/ch-10.md",
+    "part": "III · Variables"
+  },
+  {
+    "title": "11. The Power of Variable Names",
+    "file": "chapters/ch-11.md",
+    "part": "III · Variables"
+  },
+  {
+    "title": "12. Fundamental Data Types",
+    "file": "chapters/ch-12.md",
+    "part": "III · Variables"
+  },
+  {
+    "title": "13. Unusual Data Types",
+    "file": "chapters/ch-13.md",
+    "part": "III · Variables"
+  },
+  {
+    "title": "14. Organizing Straight-Line Code",
+    "file": "chapters/ch-14.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "15. Using Conditionals",
+    "file": "chapters/ch-15.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "16. Controlling Loops",
+    "file": "chapters/ch-16.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "17. Unusual Control Structures",
+    "file": "chapters/ch-17.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "18. Table-Driven Methods",
+    "file": "chapters/ch-18.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "19. General Control Issues",
+    "file": "chapters/ch-19.md",
+    "part": "IV · Statements"
+  },
+  {
+    "title": "20. The Software-Quality Landscape",
+    "file": "chapters/ch-20.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "21. Collaborative Construction",
+    "file": "chapters/ch-21.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "22. Developer Testing",
+    "file": "chapters/ch-22.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "23. Debugging",
+    "file": "chapters/ch-23.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "24. Refactoring",
+    "file": "chapters/ch-24.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "25. Code-Tuning Strategies",
+    "file": "chapters/ch-25.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "26. Code-Tuning Techniques",
+    "file": "chapters/ch-26.md",
+    "part": "V · Code improvements"
+  },
+  {
+    "title": "27. How Program Size Affects Construction",
+    "file": "chapters/ch-27.md",
+    "part": "VI · System considerations"
+  },
+  {
+    "title": "28. Managing Construction",
+    "file": "chapters/ch-28.md",
+    "part": "VI · System considerations"
+  },
+  {
+    "title": "29. Integration",
+    "file": "chapters/ch-29.md",
+    "part": "VI · System considerations"
+  },
+  {
+    "title": "30. Programming Tools",
+    "file": "chapters/ch-30.md",
+    "part": "VI · System considerations"
+  },
+  {
+    "title": "31. Layout and Style",
+    "file": "chapters/ch-31.md",
+    "part": "VII · Craftsmanship"
+  },
+  {
+    "title": "32. Self-Documenting Code",
+    "file": "chapters/ch-32.md",
+    "part": "VII · Craftsmanship"
+  },
+  {
+    "title": "33. Personal Character",
+    "file": "chapters/ch-33.md",
+    "part": "VII · Craftsmanship"
+  },
+  {
+    "title": "34. Themes in Software Craftsmanship",
+    "file": "chapters/ch-34.md",
+    "part": "VII · Craftsmanship"
+  },
+  {
+    "title": "35. Where to Find More Information",
+    "file": "chapters/ch-35.md",
+    "part": "VII · Craftsmanship"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "title": "1. Welcome to Software Construction",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Metaphors for a Richer Understanding of Software Development",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Measure Twice, Cut Once: Upstream Prerequisites",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Key Construction Decisions",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Design in Construction",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Working Classes",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. High-Quality Routines",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Defensive Programming",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. The Pseudocode Programming Process",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. General Issues in Using Variables",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. The Power of Variable Names",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Fundamental Data Types",
+    "file": "chapters/ch-12.md"
+  }
+]

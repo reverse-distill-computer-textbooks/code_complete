@@ -1,0 +1,50 @@
+[
+  {
+    "title": "13. Unusual Data Types",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. Organizing Straight-Line Code",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. Using Conditionals",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. Controlling Loops",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Unusual Control Structures",
+    "file": "chapters/ch-17.md"
+  },
+  {
+    "title": "18. Table-Driven Methods",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "19. General Control Issues",
+    "file": "chapters/ch-19.md"
+  },
+  {
+    "title": "20. The Software-Quality Landscape",
+    "file": "chapters/ch-20.md"
+  },
+  {
+    "title": "21. Collaborative Construction",
+    "file": "chapters/ch-21.md"
+  },
+  {
+    "title": "22. Developer Testing",
+    "file": "chapters/ch-22.md"
+  },
+  {
+    "title": "23. Debugging",
+    "file": "chapters/ch-23.md"
+  },
+  {
+    "title": "24. Refactoring",
+    "file": "chapters/ch-24.md"
+  }
+]
